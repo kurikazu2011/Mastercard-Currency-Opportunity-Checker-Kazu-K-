@@ -1,13 +1,13 @@
 {
-  "fetched_at_utc": "2026-12-10 08:40:28",
+  "fetched_at_utc": "2026-12-10 09:00:27",
   "rates": [
     {
       "pair": "USD/EUR",
       "base": "USD",
       "target": "EUR",
       "mastercard_rate": 0.922934,
-      "market_rate": 0.9217000007629395,
-      "diff": 0.001233999237060579,
+      "market_rate": 0.9211999773979187,
+      "diff": 0.001734022602081331,
       "opportunity": false,
       "error": null
     },
@@ -16,8 +16,8 @@
       "base": "EUR",
       "target": "USD",
       "mastercard_rate": 1.0911992,
-      "market_rate": 1.0849517583847046,
-      "diff": 0.006247441615295335,
+      "market_rate": 1.0855406522750854,
+      "diff": 0.0056585477249144756,
       "opportunity": false,
       "error": null
     },
@@ -26,8 +26,8 @@
       "base": "USD",
       "target": "CAD",
       "mastercard_rate": 1.4283,
-      "market_rate": 1.4331400394439697,
-      "diff": -0.0048400394439698236,
+      "market_rate": 1.4330099821090698,
+      "diff": -0.004709982109069921,
       "opportunity": true,
       "error": null
     },
@@ -36,8 +36,8 @@
       "base": "CAD",
       "target": "USD",
       "mastercard_rate": 0.7023458,
-      "market_rate": 0.6977880001068115,
-      "diff": 0.004557799893188497,
+      "market_rate": 0.6978269815444946,
+      "diff": 0.004518818455505391,
       "opportunity": false,
       "error": null
     },
@@ -46,9 +46,9 @@
       "base": "USD",
       "target": "MXN",
       "mastercard_rate": 19.8195,
-      "market_rate": 19.84000015258789,
-      "diff": -0.020500152587889175,
-      "opportunity": true,
+      "market_rate": 19.81361961364746,
+      "diff": 0.005880386352540512,
+      "opportunity": false,
       "error": null
     },
     {
@@ -56,8 +56,8 @@
       "base": "MXN",
       "target": "USD",
       "mastercard_rate": 0.0505413,
-      "market_rate": 0.05040322616696358,
-      "diff": 0.00013807383303642007,
+      "market_rate": 0.05047033354640007,
+      "diff": 7.096645359992715e-05,
       "opportunity": false,
       "error": null
     },
@@ -66,8 +66,8 @@
       "base": "USD",
       "target": "JPY",
       "mastercard_rate": 160.87,
-      "market_rate": 161.16700744628906,
-      "diff": -0.29700744628905795,
+      "market_rate": 161.17999267578125,
+      "diff": -0.30999267578124545,
       "opportunity": true,
       "error": null
     },
@@ -76,8 +76,8 @@
       "base": "JPY",
       "target": "USD",
       "mastercard_rate": 0.0062449,
-      "market_rate": 0.00620474386960268,
-      "diff": 4.015613039732007e-05,
+      "market_rate": 0.006204166449606419,
+      "diff": 4.073355039358167e-05,
       "opportunity": false,
       "error": null
     },
@@ -86,8 +86,8 @@
       "base": "USD",
       "target": "GBP",
       "mastercard_rate": 0.770653,
-      "market_rate": 0.7684199810028076,
-      "diff": 0.0022330189971924153,
+      "market_rate": 0.7678400278091431,
+      "diff": 0.002812972190856966,
       "opportunity": false,
       "error": null
     },
@@ -96,9 +96,9 @@
       "base": "GBP",
       "target": "USD",
       "mastercard_rate": 1.3014987,
-      "market_rate": 1.301371693611145,
-      "diff": 0.00012700638885498883,
-      "opportunity": false,
+      "market_rate": 1.3023545742034912,
+      "diff": -0.0008558742034912026,
+      "opportunity": true,
       "error": null
     },
     {
@@ -106,8 +106,8 @@
       "base": "EUR",
       "target": "GBP",
       "mastercard_rate": 0.8374,
-      "market_rate": 0.8335599899291992,
-      "diff": 0.0038400100708008145,
+      "market_rate": 0.8332399725914001,
+      "diff": 0.004160027408599887,
       "opportunity": false,
       "error": null
     },
@@ -116,8 +116,8 @@
       "base": "GBP",
       "target": "EUR",
       "mastercard_rate": 1.1987533,
-      "market_rate": 1.1992000341415405,
-      "diff": -0.00044673414154061675,
+      "market_rate": 1.1995999813079834,
+      "diff": -0.0008466813079834878,
       "opportunity": true,
       "error": null
     }
