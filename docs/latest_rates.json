@@ -1,13 +1,13 @@
 {
-  "fetched_at_utc": "2026-12-24 15:40:28",
+  "fetched_at_utc": "2026-12-24 16:00:35",
   "rates": [
     {
       "pair": "USD/EUR",
       "base": "USD",
       "target": "EUR",
       "mastercard_rate": 0.937998,
-      "market_rate": 0.9334999918937683,
-      "diff": 0.004498008106231688,
+      "market_rate": 0.9340000152587891,
+      "diff": 0.003997984741210936,
       "opportunity": false,
       "error": null
     },
@@ -16,8 +16,8 @@
       "base": "EUR",
       "target": "USD",
       "mastercard_rate": 1.0736998,
-      "market_rate": 1.071237325668335,
-      "diff": 0.002462474331665021,
+      "market_rate": 1.0706638097763062,
+      "diff": 0.0030359902236938296,
       "opportunity": false,
       "error": null
     },
@@ -26,8 +26,8 @@
       "base": "USD",
       "target": "CAD",
       "mastercard_rate": 1.4408,
-      "market_rate": 1.4327000379562378,
-      "diff": 0.008099962043762288,
+      "market_rate": 1.4346599578857422,
+      "diff": 0.006140042114257893,
       "opportunity": false,
       "error": null
     },
@@ -36,9 +36,9 @@
       "base": "CAD",
       "target": "USD",
       "mastercard_rate": 0.6973987,
-      "market_rate": 0.6978074908256531,
-      "diff": -0.00040879082565303815,
-      "opportunity": true,
+      "market_rate": 0.6970292925834656,
+      "diff": 0.00036940741653446185,
+      "opportunity": false,
       "error": null
     },
     {
@@ -46,8 +46,8 @@
       "base": "USD",
       "target": "MXN",
       "mastercard_rate": 19.964,
-      "market_rate": 19.841249465942383,
-      "diff": 0.12275053405761582,
+      "market_rate": 19.834030151367188,
+      "diff": 0.12996984863281114,
       "opportunity": false,
       "error": null
     },
@@ -56,8 +56,8 @@
       "base": "MXN",
       "target": "USD",
       "mastercard_rate": 0.0503954,
-      "market_rate": 0.05040005221962929,
-      "diff": -4.6522196292878015e-06,
+      "market_rate": 0.05041562765836716,
+      "diff": -2.0227658367157064e-05,
       "opportunity": true,
       "error": null
     },
@@ -66,9 +66,9 @@
       "base": "USD",
       "target": "JPY",
       "mastercard_rate": 161.97,
-      "market_rate": 161.96600341796875,
-      "diff": 0.003996582031248863,
-      "opportunity": false,
+      "market_rate": 161.99200439453125,
+      "diff": -0.022004394531251137,
+      "opportunity": true,
       "error": null
     },
     {
@@ -76,8 +76,8 @@
       "base": "JPY",
       "target": "USD",
       "mastercard_rate": 0.0061923,
-      "market_rate": 0.006174135021865368,
-      "diff": 1.816497813463252e-05,
+      "market_rate": 0.0061732204630970955,
+      "diff": 1.907953690290492e-05,
       "opportunity": false,
       "error": null
     },
@@ -85,9 +85,9 @@
       "pair": "USD/GBP",
       "base": "USD",
       "target": "GBP",
-      "mastercard_rate": 0.785052,
-      "market_rate": 0.7807999849319458,
-      "diff": 0.004252015068054171,
+      "mastercard_rate": 0.785792,
+      "market_rate": 0.7816200256347656,
+      "diff": 0.004171974365234421,
       "opportunity": false,
       "error": null
     },
@@ -95,9 +95,9 @@
       "pair": "GBP/USD",
       "base": "GBP",
       "target": "USD",
-      "mastercard_rate": 1.2817999,
-      "market_rate": 1.2807377576828003,
-      "diff": 0.001062142317199699,
+      "mastercard_rate": 1.2809986,
+      "market_rate": 1.2793940305709839,
+      "diff": 0.0016045694290161006,
       "opportunity": false,
       "error": null
     },
@@ -106,8 +106,8 @@
       "base": "EUR",
       "target": "GBP",
       "mastercard_rate": 0.8385,
-      "market_rate": 0.8361999988555908,
-      "diff": 0.0023000011444092028,
+      "market_rate": 0.8365600109100342,
+      "diff": 0.0019399890899658434,
       "opportunity": false,
       "error": null
     },
@@ -116,8 +116,8 @@
       "base": "GBP",
       "target": "EUR",
       "mastercard_rate": 1.1966017,
-      "market_rate": 1.1953999996185303,
-      "diff": 0.001201700381469717,
+      "market_rate": 1.1948000192642212,
+      "diff": 0.001801680735778799,
       "opportunity": false,
       "error": null
     }
