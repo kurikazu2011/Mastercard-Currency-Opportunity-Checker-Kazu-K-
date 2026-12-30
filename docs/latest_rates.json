@@ -1,33 +1,33 @@
 {
-  "fetched_at_utc": "2026-12-30 00:00:30",
+  "fetched_at_utc": "2026-12-30 00:20:30",
   "rates": [
     {
       "pair": "USD/EUR",
       "base": "USD",
       "target": "EUR",
       "mastercard_rate": 0.937558,
-      "market_rate": null,
-      "diff": null,
-      "opportunity": null,
-      "error": "Yahoo Finance returned no data for USDEUR=X"
+      "market_rate": 0.9408000111579895,
+      "diff": -0.0032420111579894995,
+      "opportunity": true,
+      "error": null
     },
     {
       "pair": "EUR/USD",
       "base": "EUR",
       "target": "USD",
       "mastercard_rate": 1.0712993,
-      "market_rate": null,
-      "diff": null,
-      "opportunity": null,
-      "error": "Yahoo Finance returned no data for EURUSD=X"
+      "market_rate": 1.062925100326538,
+      "diff": 0.008374199673461868,
+      "opportunity": false,
+      "error": null
     },
     {
       "pair": "USD/CAD",
       "base": "USD",
       "target": "CAD",
       "mastercard_rate": 1.4378,
-      "market_rate": 1.4413000345230103,
-      "diff": -0.003500034523010287,
+      "market_rate": 1.4414700269699097,
+      "diff": -0.003670026969909701,
       "opportunity": true,
       "error": null
     },
@@ -36,8 +36,8 @@
       "base": "CAD",
       "target": "USD",
       "mastercard_rate": 0.6976906,
-      "market_rate": 0.6938180923461914,
-      "diff": 0.0038725076538086434,
+      "market_rate": 0.6937362551689148,
+      "diff": 0.003954344831085255,
       "opportunity": false,
       "error": null
     },
@@ -46,8 +46,8 @@
       "base": "USD",
       "target": "MXN",
       "mastercard_rate": 19.851,
-      "market_rate": 19.904600143432617,
-      "diff": -0.0536001434326181,
+      "market_rate": 19.902999877929688,
+      "diff": -0.05199987792968841,
       "opportunity": true,
       "error": null
     },
@@ -56,8 +56,8 @@
       "base": "MXN",
       "target": "USD",
       "mastercard_rate": 0.0503753,
-      "market_rate": 0.05023964121937752,
-      "diff": 0.00013565878062248016,
+      "market_rate": 0.05023787543177605,
+      "diff": 0.0001374245682239511,
       "opportunity": false,
       "error": null
     },
@@ -66,8 +66,8 @@
       "base": "USD",
       "target": "JPY",
       "mastercard_rate": 162.93,
-      "market_rate": 162.72799682617188,
-      "diff": 0.20200317382813182,
+      "market_rate": 162.75399780273438,
+      "diff": 0.17600219726563182,
       "opportunity": false,
       "error": null
     },
@@ -75,9 +75,9 @@
       "pair": "JPY/USD",
       "base": "JPY",
       "target": "USD",
-      "mastercard_rate": 0.0061527,
-      "market_rate": 0.006145563907921314,
-      "diff": 7.136092078685423e-06,
+      "mastercard_rate": 0.0061789,
+      "market_rate": 0.006144242361187935,
+      "diff": 3.4657638812065315e-05,
       "opportunity": false,
       "error": null
     },
@@ -85,29 +85,29 @@
       "pair": "USD/GBP",
       "base": "USD",
       "target": "GBP",
-      "mastercard_rate": 0.785175,
-      "market_rate": null,
-      "diff": null,
-      "opportunity": null,
-      "error": "Yahoo Finance returned no data for USDGBP=X"
+      "mastercard_rate": 0.784436,
+      "market_rate": 0.7856199741363525,
+      "diff": -0.001183974136352517,
+      "opportunity": true,
+      "error": null
     },
     {
       "pair": "GBP/USD",
       "base": "GBP",
       "target": "USD",
-      "mastercard_rate": 1.2814993,
-      "market_rate": null,
-      "diff": null,
-      "opportunity": null,
-      "error": "Yahoo Finance returned no data for GBPUSD=X"
+      "mastercard_rate": 1.2801,
+      "market_rate": 1.2728800773620605,
+      "diff": 0.007219922637939469,
+      "opportunity": false,
+      "error": null
     },
     {
       "pair": "EUR/GBP",
       "base": "EUR",
       "target": "GBP",
       "mastercard_rate": 0.8377,
-      "market_rate": 0.8347499966621399,
-      "diff": 0.0029500033378601076,
+      "market_rate": 0.8347799777984619,
+      "diff": 0.002920022201538086,
       "opportunity": false,
       "error": null
     },
@@ -116,10 +116,10 @@
       "base": "GBP",
       "target": "EUR",
       "mastercard_rate": 1.1981788,
-      "market_rate": null,
-      "diff": null,
-      "opportunity": null,
-      "error": "Yahoo Finance returned no data for GBPEUR=X"
+      "market_rate": 1.1972999572753906,
+      "diff": 0.0008788427246093633,
+      "opportunity": false,
+      "error": null
     }
   ]
 }
