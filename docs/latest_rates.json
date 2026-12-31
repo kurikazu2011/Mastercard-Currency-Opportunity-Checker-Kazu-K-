@@ -1,33 +1,33 @@
 {
-  "fetched_at_utc": "2026-12-30 23:40:28",
+  "fetched_at_utc": "2026-12-31 00:00:33",
   "rates": [
     {
       "pair": "USD/EUR",
       "base": "USD",
       "target": "EUR",
       "mastercard_rate": 0.940291,
-      "market_rate": 0.9433000087738037,
-      "diff": -0.003009008773803723,
-      "opportunity": true,
-      "error": null
+      "market_rate": null,
+      "diff": null,
+      "opportunity": null,
+      "error": "Yahoo Finance returned no data for USDEUR=X"
     },
     {
       "pair": "EUR/USD",
       "base": "EUR",
       "target": "USD",
       "mastercard_rate": 1.0691997,
-      "market_rate": 1.0601080656051636,
-      "diff": 0.009091634394836401,
-      "opportunity": false,
-      "error": null
+      "market_rate": null,
+      "diff": null,
+      "opportunity": null,
+      "error": "Yahoo Finance returned no data for EURUSD=X"
     },
     {
       "pair": "USD/CAD",
       "base": "USD",
       "target": "CAD",
       "mastercard_rate": 1.4402,
-      "market_rate": 1.4424500465393066,
-      "diff": -0.002250046539306716,
+      "market_rate": 1.4422999620437622,
+      "diff": -0.0020999620437622823,
       "opportunity": true,
       "error": null
     },
@@ -36,8 +36,8 @@
       "base": "CAD",
       "target": "USD",
       "mastercard_rate": 0.6973501,
-      "market_rate": 0.693264901638031,
-      "diff": 0.004085198361968967,
+      "market_rate": 0.6933370232582092,
+      "diff": 0.004013076741790744,
       "opportunity": false,
       "error": null
     },
@@ -46,8 +46,8 @@
       "base": "USD",
       "target": "MXN",
       "mastercard_rate": 19.9152,
-      "market_rate": 20.009000778198242,
-      "diff": -0.0938007781982435,
+      "market_rate": 20.014169692993164,
+      "diff": -0.09896969299316538,
       "opportunity": true,
       "error": null
     },
@@ -56,8 +56,8 @@
       "base": "MXN",
       "target": "USD",
       "mastercard_rate": 0.0504582,
-      "market_rate": 0.04997750744223595,
-      "diff": 0.000480692557764055,
+      "market_rate": 0.049964599311351776,
+      "diff": 0.0004936006886482255,
       "opportunity": false,
       "error": null
     },
@@ -66,8 +66,8 @@
       "base": "USD",
       "target": "JPY",
       "mastercard_rate": 162.87,
-      "market_rate": 162.41900634765625,
-      "diff": 0.45099365234375455,
+      "market_rate": 162.40899658203125,
+      "diff": 0.46100341796875455,
       "opportunity": false,
       "error": null
     },
@@ -76,8 +76,8 @@
       "base": "JPY",
       "target": "USD",
       "mastercard_rate": 0.0061527,
-      "market_rate": 0.006157218478620052,
-      "diff": -4.518478620052675e-06,
+      "market_rate": 0.0061572943814098835,
+      "diff": -4.594381409883837e-06,
       "opportunity": true,
       "error": null
     },
@@ -86,28 +86,28 @@
       "base": "USD",
       "target": "GBP",
       "mastercard_rate": 0.785175,
-      "market_rate": 0.7872800230979919,
-      "diff": -0.002105023097991987,
-      "opportunity": true,
-      "error": null
+      "market_rate": null,
+      "diff": null,
+      "opportunity": null,
+      "error": "Yahoo Finance returned no data for USDGBP=X"
     },
     {
       "pair": "GBP/USD",
       "base": "GBP",
       "target": "USD",
       "mastercard_rate": 1.2814993,
-      "market_rate": 1.2701960802078247,
-      "diff": 0.01130321979217519,
-      "opportunity": false,
-      "error": null
+      "market_rate": null,
+      "diff": null,
+      "opportunity": null,
+      "error": "Yahoo Finance returned no data for GBPUSD=X"
     },
     {
       "pair": "EUR/GBP",
       "base": "EUR",
       "target": "GBP",
       "mastercard_rate": 0.8365,
-      "market_rate": 0.8343999981880188,
-      "diff": 0.0021000018119812225,
+      "market_rate": 0.83433997631073,
+      "diff": 0.002160023689270041,
       "opportunity": false,
       "error": null
     },
@@ -116,10 +116,10 @@
       "base": "GBP",
       "target": "EUR",
       "mastercard_rate": 1.199904,
-      "market_rate": 1.1979000568389893,
-      "diff": 0.002003943161010824,
-      "opportunity": false,
-      "error": null
+      "market_rate": null,
+      "diff": null,
+      "opportunity": null,
+      "error": "Yahoo Finance returned no data for GBPEUR=X"
     }
   ]
 }
