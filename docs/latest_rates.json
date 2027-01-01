@@ -1,125 +1,125 @@
 {
-  "fetched_at_utc": "2027-01-01 02:00:26",
+  "fetched_at_utc": "2027-01-01 02:20:29",
   "rates": [
     {
       "pair": "USD/EUR",
       "base": "USD",
       "target": "EUR",
-      "mastercard_rate": 0.943841,
+      "mastercard_rate": null,
       "market_rate": null,
       "diff": null,
       "opportunity": null,
-      "error": "Yahoo Finance returned no data for USDEUR=X"
+      "error": "Mastercard API failed: 403"
     },
     {
       "pair": "EUR/USD",
       "base": "EUR",
       "target": "USD",
-      "mastercard_rate": 1.0642,
+      "mastercard_rate": null,
       "market_rate": null,
       "diff": null,
       "opportunity": null,
-      "error": "Yahoo Finance returned no data for EURUSD=X"
+      "error": "Mastercard API failed: 403"
     },
     {
       "pair": "USD/CAD",
       "base": "USD",
       "target": "CAD",
-      "mastercard_rate": 1.4446,
-      "market_rate": 1.4464000463485718,
-      "diff": -0.0018000463485716711,
-      "opportunity": true,
-      "error": null
+      "mastercard_rate": null,
+      "market_rate": null,
+      "diff": null,
+      "opportunity": null,
+      "error": "Mastercard API failed: 403"
     },
     {
       "pair": "CAD/USD",
       "base": "CAD",
       "target": "USD",
-      "mastercard_rate": 0.6948787,
-      "market_rate": 0.6913716793060303,
-      "diff": 0.003507020693969687,
-      "opportunity": false,
-      "error": null
+      "mastercard_rate": null,
+      "market_rate": null,
+      "diff": null,
+      "opportunity": null,
+      "error": "Mastercard API failed: 403"
     },
     {
       "pair": "USD/MXN",
       "base": "USD",
       "target": "MXN",
-      "mastercard_rate": 19.8885,
+      "mastercard_rate": null,
       "market_rate": null,
       "diff": null,
       "opportunity": null,
-      "error": "Yahoo Finance returned no data for USDMXN=X"
+      "error": "Mastercard API failed: 403"
     },
     {
       "pair": "MXN/USD",
       "base": "MXN",
       "target": "USD",
-      "mastercard_rate": 0.0502899,
+      "mastercard_rate": null,
       "market_rate": null,
       "diff": null,
       "opportunity": null,
-      "error": "Yahoo Finance returned no data for MXNUSD=X"
+      "error": "Mastercard API failed: 403"
     },
     {
       "pair": "USD/JPY",
       "base": "USD",
       "target": "JPY",
-      "mastercard_rate": 162.82,
+      "mastercard_rate": null,
       "market_rate": null,
       "diff": null,
       "opportunity": null,
-      "error": "Yahoo Finance returned no data for USDJPY=X"
+      "error": "Mastercard API failed: 403"
     },
     {
       "pair": "JPY/USD",
       "base": "JPY",
       "target": "USD",
-      "mastercard_rate": 0.006166,
+      "mastercard_rate": null,
       "market_rate": null,
       "diff": null,
       "opportunity": null,
-      "error": "Yahoo Finance returned no data for JPYUSD=X"
+      "error": "Mastercard API failed: 403"
     },
     {
       "pair": "USD/GBP",
       "base": "USD",
       "target": "GBP",
-      "mastercard_rate": 0.790076,
+      "mastercard_rate": null,
       "market_rate": null,
       "diff": null,
       "opportunity": null,
-      "error": "Yahoo Finance returned no data for USDGBP=X"
+      "error": "Mastercard API failed: 403"
     },
     {
       "pair": "GBP/USD",
       "base": "GBP",
       "target": "USD",
-      "mastercard_rate": 1.2734992,
+      "mastercard_rate": null,
       "market_rate": null,
       "diff": null,
       "opportunity": null,
-      "error": "Yahoo Finance returned no data for GBPUSD=X"
+      "error": "Mastercard API failed: 403"
     },
     {
       "pair": "EUR/GBP",
       "base": "EUR",
       "target": "GBP",
-      "mastercard_rate": 0.8361,
-      "market_rate": 0.8315100073814392,
-      "diff": 0.004589992618560745,
-      "opportunity": false,
-      "error": null
+      "mastercard_rate": null,
+      "market_rate": null,
+      "diff": null,
+      "opportunity": null,
+      "error": "Mastercard API failed: 403"
     },
     {
       "pair": "GBP/EUR",
       "base": "GBP",
       "target": "EUR",
-      "mastercard_rate": 1.199904,
-      "market_rate": 1.2021000385284424,
-      "diff": -0.002196038528442301,
-      "opportunity": true,
-      "error": null
+      "mastercard_rate": null,
+      "market_rate": null,
+      "diff": null,
+      "opportunity": null,
+      "error": "Mastercard API failed: 403"
     }
   ]
 }
