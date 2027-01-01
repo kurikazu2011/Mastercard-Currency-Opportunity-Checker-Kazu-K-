@@ -1,33 +1,33 @@
 {
-  "fetched_at_utc": "2027-01-01 03:00:28",
+  "fetched_at_utc": "2027-01-01 03:20:26",
   "rates": [
     {
       "pair": "USD/EUR",
       "base": "USD",
       "target": "EUR",
-      "mastercard_rate": 0.943841,
-      "market_rate": null,
-      "diff": null,
-      "opportunity": null,
-      "error": "Yahoo Finance returned no data for USDEUR=X"
+      "mastercard_rate": 0.947957,
+      "market_rate": 0.947700023651123,
+      "diff": 0.0002569763488770027,
+      "opportunity": false,
+      "error": null
     },
     {
       "pair": "EUR/USD",
       "base": "EUR",
       "target": "USD",
-      "mastercard_rate": 1.0642,
-      "market_rate": null,
-      "diff": null,
-      "opportunity": null,
-      "error": "Yahoo Finance returned no data for EURUSD=X"
+      "mastercard_rate": 1.0612996,
+      "market_rate": 1.0551862716674805,
+      "diff": 0.00611332833251943,
+      "opportunity": false,
+      "error": null
     },
     {
       "pair": "USD/CAD",
       "base": "USD",
       "target": "CAD",
-      "mastercard_rate": 1.4446,
-      "market_rate": 1.4464000463485718,
-      "diff": -0.0018000463485716711,
+      "mastercard_rate": 1.4451,
+      "market_rate": 1.4466300010681152,
+      "diff": -0.0015300010681151832,
       "opportunity": true,
       "error": null
     },
@@ -35,9 +35,9 @@
       "pair": "CAD/USD",
       "base": "CAD",
       "target": "USD",
-      "mastercard_rate": 0.6948787,
-      "market_rate": 0.6913716793060303,
-      "diff": 0.003507020693969687,
+      "mastercard_rate": 0.6942516,
+      "market_rate": 0.6912617683410645,
+      "diff": 0.0029898316589355156,
       "opportunity": false,
       "error": null
     },
@@ -45,7 +45,7 @@
       "pair": "USD/MXN",
       "base": "USD",
       "target": "MXN",
-      "mastercard_rate": 19.8885,
+      "mastercard_rate": 20.0067,
       "market_rate": null,
       "diff": null,
       "opportunity": null,
@@ -55,7 +55,7 @@
       "pair": "MXN/USD",
       "base": "MXN",
       "target": "USD",
-      "mastercard_rate": 0.0502899,
+      "mastercard_rate": 0.0500806,
       "market_rate": null,
       "diff": null,
       "opportunity": null,
@@ -65,7 +65,7 @@
       "pair": "USD/JPY",
       "base": "USD",
       "target": "JPY",
-      "mastercard_rate": 162.82,
+      "mastercard_rate": 162.92,
       "market_rate": null,
       "diff": null,
       "opportunity": null,
@@ -86,28 +86,28 @@
       "base": "USD",
       "target": "GBP",
       "mastercard_rate": 0.790076,
-      "market_rate": null,
-      "diff": null,
-      "opportunity": null,
-      "error": "Yahoo Finance returned no data for USDGBP=X"
+      "market_rate": 0.7894600033760071,
+      "diff": 0.0006159966239929204,
+      "opportunity": false,
+      "error": null
     },
     {
       "pair": "GBP/USD",
       "base": "GBP",
       "target": "USD",
       "mastercard_rate": 1.2734992,
-      "market_rate": null,
-      "diff": null,
-      "opportunity": null,
-      "error": "Yahoo Finance returned no data for GBPUSD=X"
+      "market_rate": 1.266688585281372,
+      "diff": 0.006810614718627983,
+      "opportunity": false,
+      "error": null
     },
     {
       "pair": "EUR/GBP",
       "base": "EUR",
       "target": "GBP",
-      "mastercard_rate": 0.8361,
-      "market_rate": 0.8315100073814392,
-      "diff": 0.004589992618560745,
+      "mastercard_rate": 0.8351,
+      "market_rate": 0.8315200209617615,
+      "diff": 0.003579979038238479,
       "opportunity": false,
       "error": null
     },
@@ -115,10 +115,10 @@
       "pair": "GBP/EUR",
       "base": "GBP",
       "target": "EUR",
-      "mastercard_rate": 1.199904,
+      "mastercard_rate": 1.2025012,
       "market_rate": 1.2021000385284424,
-      "diff": -0.002196038528442301,
-      "opportunity": true,
+      "diff": 0.000401161471557554,
+      "opportunity": false,
       "error": null
     }
   ]
